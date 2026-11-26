@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Multi Uploader</title>
+<meta name="description" content="How Multi Uploader handles your YouTube, TikTok and Instagram data.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><a href="./">Multi Uploader</a></header>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 26 November 2026</p>
+
+  <p>Multi Uploader is a personal app that runs on its owner's own Mac and posts the owner's videos to the owner's own YouTube, TikTok and Instagram accounts. This policy explains what the app accesses, where it keeps it and how to remove it.</p>
+
+  <h2>What the app accesses</h2>
+  <p>When you connect an account, the platform asks you to allow access. The app uses that access only for the following:</p>
+  <ul>
+    <li><strong>YouTube (Google):</strong> it uploads the videos you choose to the channel you choose, with the title, description and privacy setting you enter. It reads the channel's name and picture so you can tell your channels apart. It asks Google for the <code>youtube.upload</code> and <code>youtube.readonly</code> permissions.</li>
+    <li><strong>TikTok:</strong> it reads your display name and profile picture, and sends the videos you choose to your TikTok inbox as drafts. It asks TikTok for the <code>user.info.basic</code> and <code>video.upload</code> permissions, plus <code>video.publish</code> only if you turn on direct posting.</li>
+    <li><strong>Instagram (Meta):</strong> it reads your username, account type and profile picture, and publishes the videos you choose as Reels.</li>
+  </ul>
+  <p>The app doesn't read, change or delete your other videos, comments, messages, followers or analytics.</p>
+
+  <h2>Where your data is kept</h2>
+  <ul>
+    <li>The sign-in tokens, the developer keys and the videos you pick are stored only on the Mac that runs the app, in a folder that only that Mac user can read.</li>
+    <li>The app copies each video you pick into that folder and deletes the copy after 3 days.</li>
+    <li>The app has no server. Nothing is sent to the app's developer or to any other company, except the platforms you post to, as described here.</li>
+  </ul>
+
+  <h2>Who your data is shared with</h2>
+  <ul>
+    <li>Your videos, captions and titles go only to the platform you choose to post them to.</li>
+    <li>Instagram only accepts videos from a web link. While a Reel is posting, the app opens a temporary link with a random address through Cloudflare's tunnel service, so Instagram can download that one video. The link closes when Instagram has finished. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</li>
+    <li>The app doesn't sell your data, show ads or use your data for anything other than posting your videos.</li>
+  </ul>
+
+  <h2>The platforms' own terms</h2>
+  <p>The app uses YouTube API Services. By connecting a YouTube channel, you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google handles your data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>TikTok handles your data under the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>. Meta handles your Instagram data under the <a href="https://privacycenter.instagram.com/policy">Instagram Privacy Policy</a>.</p>
+
+  <h2>How to remove access and delete your data</h2>
+  <ul>
+    <li><strong>In the app:</strong> remove an account from the list. This deletes its sign-in token from the Mac.</li>
+    <li><strong>Google:</strong> remove Multi Uploader on your <a href="https://myaccount.google.com/permissions">Google Account's third-party connections page</a>.</li>
+    <li><strong>TikTok:</strong> in the TikTok app, open <strong>Settings and privacy → Security &amp; permissions</strong> and remove Multi Uploader from the apps and services that have access.</li>
+    <li><strong>Instagram:</strong> open <strong>Settings → Apps and websites</strong> and remove Multi Uploader.</li>
+    <li><strong>Everything:</strong> delete the app and its folder, <code>~/Library/Application Support/Multi Uploader</code>, from the Mac. This deletes all tokens, keys and video copies.</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>For any question about this policy, <a href="https://github.com/majusmok-alt/multi-uploader-site/issues">open an issue on this page's GitHub repository</a>.</p>
+
+  <nav>
+    <a href="./">Home</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+</main>
+</body>
+</html>
